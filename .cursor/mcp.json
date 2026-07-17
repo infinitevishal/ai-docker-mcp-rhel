@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "docker": {
+      "command": "uv",
+      "args": ["run", "--with", "docker-mcp", "docker-mcp", "--access-mode=unrestricted"],
+      "env": { "DOCKER_HOST": "unix:///var/run/docker.sock" }
+    }
+  }
+}
